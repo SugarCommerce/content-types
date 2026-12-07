@@ -73,6 +73,7 @@ final class BlockTemplate {
 	 * @param mixed $name What was written.
 	 *
 	 * @return string|null
+	 * @since 1.0.0
 	 */
 	private static function name( mixed $name ): ?string {
 		if ( ! is_string( $name ) ) {

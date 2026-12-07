@@ -25,6 +25,8 @@ use SugarCommerce\ContentTypes\Support\Rewrites;
  *         'objects'      => [ 'book' ],
  *         'hierarchical' => true,
  *     ] );
+ *
+ * @since 1.0.0
  */
 final class Taxonomy {
 
@@ -61,6 +63,7 @@ final class Taxonomy {
 	 * @param array<string, mixed> $config   Its configuration.
 	 *
 	 * @return Taxonomy
+	 * @since 1.0.0
 	 */
 	public static function register( string $taxonomy, array $config = [] ): self {
 		$tax = new self( $taxonomy, $config );
@@ -79,6 +82,8 @@ final class Taxonomy {
 	 *
 	 * @param string               $taxonomy The slug.
 	 * @param array<string, mixed> $config   Its configuration.
+	 *
+	 * @since 1.0.0
 	 */
 	public function __construct( string $taxonomy, array $config = [] ) {
 		$this->taxonomy = $taxonomy;
@@ -91,6 +96,7 @@ final class Taxonomy {
 	 * @param array<string, mixed> $config The configuration.
 	 *
 	 * @return array<string, mixed>
+	 * @since 1.0.0
 	 */
 	private function parse( array $config ): array {
 		$config = array_merge(
@@ -140,6 +146,7 @@ final class Taxonomy {
 	 * Hooked onto init by register(); runs once.
 	 *
 	 * @return void
+	 * @since 1.0.0
 	 */
 	public function on_init(): void {
 		if ( $this->registered ) {
@@ -168,6 +175,7 @@ final class Taxonomy {
 	 * The slug.
 	 *
 	 * @return string
+	 * @since 1.0.0
 	 */
 	public function slug(): string {
 		return $this->taxonomy;
@@ -177,6 +185,7 @@ final class Taxonomy {
 	 * The configuration as it was resolved.
 	 *
 	 * @return array<string, mixed>
+	 * @since 1.0.0
 	 */
 	public function config(): array {
 		return $this->config;
@@ -186,6 +195,7 @@ final class Taxonomy {
 	 * Whether it has been handed to WordPress.
 	 *
 	 * @return bool
+	 * @since 1.0.0
 	 */
 	public function registered(): bool {
 		return $this->registered;
@@ -195,6 +205,7 @@ final class Taxonomy {
 	 * Its labels, as WordPress was given them.
 	 *
 	 * @return array<string, string>
+	 * @since 1.0.0
 	 */
 	public function labels(): array {
 		return $this->config['labels'];

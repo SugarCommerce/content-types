@@ -200,6 +200,7 @@ trait Columns {
 	 * Hook the columns in. Part of on_init().
 	 *
 	 * @return void
+	 * @since 1.0.0
 	 */
 	private function hook_columns(): void {
 		if ( [] === $this->columns() ) {

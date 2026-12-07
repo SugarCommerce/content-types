@@ -36,6 +36,8 @@ namespace SugarCommerce\ContentTypes\Support;
  *
  * And `labels` always wins. A plugin that would rather write its own thirty
  * translated strings can, and this gets out of the way.
+ *
+ * @since 1.0.0
  */
 final class Labels {
 
@@ -171,6 +173,7 @@ final class Labels {
 	 * in a file the extractor reads, and passes `text_domain`.
 	 *
 	 * @return string[]
+	 * @since 1.0.0
 	 */
 	public static function templates(): array {
 		return array_values( array_unique( array_merge( array_values( self::POST_TYPE ), array_values( self::TAXONOMY ), array_values( self::HIERARCHICAL ), array_values( self::FLAT ) ) ) );
@@ -185,6 +188,7 @@ final class Labels {
 	 * @param string                $text_domain The consumer's text domain.
 	 *
 	 * @return array<string, string>
+	 * @since 1.0.0
 	 */
 	public static function post_type( string $singular, string $plural = '', array $overrides = [], string $text_domain = '' ): array {
 		return self::build( self::POST_TYPE, $singular, $plural, $overrides, $text_domain );
@@ -200,6 +204,7 @@ final class Labels {
 	 * @param string                $text_domain  The consumer's text domain.
 	 *
 	 * @return array<string, string>
+	 * @since 1.0.0
 	 */
 	public static function taxonomy( string $singular, string $plural = '', bool $hierarchical = false, array $overrides = [], string $text_domain = '' ): array {
 		$templates = self::TAXONOMY;
@@ -223,6 +228,7 @@ final class Labels {
 	 * @param string                $text_domain The consumer's text domain.
 	 *
 	 * @return array<string, string>
+	 * @since 1.0.0
 	 */
 	private static function build( array $templates, string $singular, string $plural, array $overrides, string $text_domain ): array {
 		$plural = '' === $plural ? self::pluralize( $singular ) : $plural;
@@ -272,6 +278,7 @@ final class Labels {
 	 * @param string $text The word or phrase.
 	 *
 	 * @return string
+	 * @since 1.0.0
 	 */
 	private static function lower( string $text ): string {
 		return implode(
@@ -294,6 +301,7 @@ final class Labels {
 	 * @param string $singular The singular form.
 	 *
 	 * @return string
+	 * @since 1.0.0
 	 */
 	public static function pluralize( string $singular ): string {
 		if ( preg_match( '/(s|ss|sh|ch|x|z)$/i', $singular ) ) {

@@ -128,6 +128,7 @@ trait Capabilities {
 	 * nothing here may grant or revoke.
 	 *
 	 * @return string[]
+	 * @since 1.0.0
 	 */
 	private static function core_capabilities(): array {
 		$core = [ 'read' ];

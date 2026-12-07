@@ -78,6 +78,7 @@ trait Statuses {
 	 * Register the statuses. Part of on_init().
 	 *
 	 * @return void
+	 * @since 1.0.0
 	 */
 	private function register_statuses(): void {
 		foreach ( $this->statuses() as $status => $args ) {
@@ -96,6 +97,7 @@ trait Statuses {
 	 * @param string $text_domain The consumer's text domain, or ''.
 	 *
 	 * @return array{0: string, 1: string, singular: string, plural: string, context: null, domain: string|null}
+	 * @since 1.0.0
 	 */
 	private static function label_count( string $label, string $text_domain ): array {
 		$counted = $label . ' <span class="count">(%s)</span>';

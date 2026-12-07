@@ -23,6 +23,8 @@ namespace SugarCommerce\ContentTypes\Support;
  * not one renders as an empty square, which is visible immediately and needs
  * no library to diagnose — and a list of every dashicon would be out of date
  * by the next release.
+ *
+ * @since 1.0.0
  */
 final class Icon {
 
@@ -78,6 +80,7 @@ final class Icon {
 	 * @param string $icon A dashicon, a shortcut, a URL or a data URI.
 	 *
 	 * @return string
+	 * @since 1.0.0
 	 */
 	public static function resolve( string $icon ): string {
 		$icon = trim( $icon );
@@ -104,6 +107,7 @@ final class Icon {
 	 * The words that resolve to something.
 	 *
 	 * @return string[]
+	 * @since 1.0.0
 	 */
 	public static function shortcuts(): array {
 		return array_keys( self::SHORTCUTS );

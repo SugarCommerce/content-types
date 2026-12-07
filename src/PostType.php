@@ -48,6 +48,8 @@ use SugarCommerce\ContentTypes\Traits\PostType\Statuses;
  * (`columns`); rewrite rules flushed once when they change
  * (`flush_rewrite`); and a block template written the short way
  * (`template`). Richer list-table columns are the columns library's.
+ *
+ * @since 1.0.0
  */
 final class PostType {
 
@@ -102,6 +104,7 @@ final class PostType {
 	 * @param array<string, mixed> $config    Its configuration.
 	 *
 	 * @return PostType
+	 * @since 1.0.0
 	 */
 	public static function register( string $post_type, array $config = [] ): self {
 		$type = new self( $post_type, $config );
@@ -120,6 +123,8 @@ final class PostType {
 	 *
 	 * @param string               $post_type The slug.
 	 * @param array<string, mixed> $config    Its configuration.
+	 *
+	 * @since 1.0.0
 	 */
 	public function __construct( string $post_type, array $config = [] ) {
 		$this->post_type = $post_type;
@@ -132,6 +137,7 @@ final class PostType {
 	 * @param array<string, mixed> $config The configuration.
 	 *
 	 * @return array<string, mixed>
+	 * @since 1.0.0
 	 */
 	private function parse( array $config ): array {
 		$config = array_merge(
@@ -192,6 +198,7 @@ final class PostType {
 	 * @param string $position A menu item to sit after.
 	 *
 	 * @return int|null
+	 * @since 1.0.0
 	 */
 	private static function menu_position( string $position ): ?int {
 		// One past core's own, so "after posts" is after Posts rather than
@@ -217,6 +224,7 @@ final class PostType {
 	 * Hooked onto init by register(); runs once.
 	 *
 	 * @return void
+	 * @since 1.0.0
 	 */
 	public function on_init(): void {
 		if ( $this->registered ) {
@@ -280,6 +288,7 @@ final class PostType {
 	 * The slug.
 	 *
 	 * @return string
+	 * @since 1.0.0
 	 */
 	public function slug(): string {
 		return $this->post_type;
@@ -289,6 +298,7 @@ final class PostType {
 	 * The configuration as it was resolved.
 	 *
 	 * @return array<string, mixed>
+	 * @since 1.0.0
 	 */
 	public function config(): array {
 		return $this->config;
@@ -298,6 +308,7 @@ final class PostType {
 	 * The taxonomies declared with it, by slug.
 	 *
 	 * @return Taxonomy[]
+	 * @since 1.0.0
 	 */
 	public function taxonomies(): array {
 		return $this->taxonomies;
@@ -307,6 +318,7 @@ final class PostType {
 	 * Whether it has been handed to WordPress.
 	 *
 	 * @return bool
+	 * @since 1.0.0
 	 */
 	public function registered(): bool {
 		return $this->registered;
@@ -316,6 +328,7 @@ final class PostType {
 	 * Its labels, as WordPress was given them.
 	 *
 	 * @return array<string, string>
+	 * @since 1.0.0
 	 */
 	public function labels(): array {
 		return $this->config['labels'];

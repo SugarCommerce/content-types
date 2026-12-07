@@ -106,6 +106,7 @@ trait Meta {
 	 * Whether any meta is to be in REST, which needs `custom-fields`.
 	 *
 	 * @return bool
+	 * @since 1.0.0
 	 */
 	private function meta_in_rest(): bool {
 		foreach ( $this->meta() as $args ) {
@@ -121,6 +122,7 @@ trait Meta {
 	 * Register the meta. Part of on_init().
 	 *
 	 * @return void
+	 * @since 1.0.0
 	 */
 	private function register_meta(): void {
 		foreach ( $this->meta() as $key => $args ) {
@@ -134,6 +136,7 @@ trait Meta {
 	 * @param string $type The meta's type.
 	 *
 	 * @return callable|null
+	 * @since 1.0.0
 	 */
 	private static function sanitizer( string $type ): ?callable {
 		// Closures, not intval and floatval: a sanitize filter is given four
