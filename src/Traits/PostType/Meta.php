@@ -13,8 +13,6 @@ declare( strict_types=1 );
 namespace SugarCommerce\ContentTypes\Traits\PostType;
 
 /**
- * Trait Meta
- *
  * `meta` registers each key with register_post_meta() for this post type
  * only, with what a key usually needs and core leaves off:
  *

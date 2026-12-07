@@ -13,8 +13,6 @@ declare( strict_types=1 );
 namespace SugarCommerce\ContentTypes\Support;
 
 /**
- * Class Rewrites
- *
  * A post type's URLs work only after the rewrite rules are rebuilt, and
  * rebuilding them is slow -- which is why a plugin that flushes on every
  * request is a support ticket, and one that never does ships a post type

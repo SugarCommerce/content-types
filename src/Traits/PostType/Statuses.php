@@ -13,8 +13,6 @@ declare( strict_types=1 );
 namespace SugarCommerce\ContentTypes\Traits\PostType;
 
 /**
- * Trait Statuses
- *
  * `statuses` registers each with register_post_status(), with the two things
  * a hand-written one usually gets wrong:
  *

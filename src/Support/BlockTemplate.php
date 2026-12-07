@@ -13,8 +13,6 @@ declare( strict_types=1 );
 namespace SugarCommerce\ContentTypes\Support;
 
 /**
- * Class BlockTemplate
- *
  * A post type's `template` is the blocks a new post starts with. Core wants
  * a list of `[ name, attributes, inner blocks ]` arrays, every level of it,
  * and a block written any other way is silently not there. This takes the

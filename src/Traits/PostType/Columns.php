@@ -15,8 +15,6 @@ namespace SugarCommerce\ContentTypes\Traits\PostType;
 use WP_Query;
 
 /**
- * Trait Columns
- *
  * The one column a post type nearly always wants and core makes four hooks
  * of: a meta value in the list, sortable. For anything richer -- images,
  * links, filters, columns on other list tables -- the columns library is the

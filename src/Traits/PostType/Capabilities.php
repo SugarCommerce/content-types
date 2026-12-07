@@ -13,8 +13,6 @@ declare( strict_types=1 );
 namespace SugarCommerce\ContentTypes\Traits\PostType;
 
 /**
- * Trait Capabilities
- *
  * A post type with a `capability_type` of its own -- `book`, or
  * `[ 'book', 'books' ]` -- is checked against capabilities nobody has:
  * WordPress builds `edit_books` and the rest, and gives them to no role, so
