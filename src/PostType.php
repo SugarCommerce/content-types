@@ -17,6 +17,7 @@ use SugarCommerce\ContentTypes\Traits\PostType\Capabilities;
 use SugarCommerce\ContentTypes\Traits\PostType\Columns;
 use SugarCommerce\ContentTypes\Traits\PostType\Meta;
 use SugarCommerce\ContentTypes\Traits\PostType\Statuses;
+use SugarCommerce\Support\Arr;
 
 /**
  * A post type, registered with labels that use its own name.
@@ -237,7 +238,7 @@ final class PostType {
 		$taxonomies = (array) $config['taxonomies'];
 
 		// Ours, not register_post_type()'s.
-		$config = array_diff_key( $config, array_flip( self::OWN ) );
+		$config = Arr::except( $config, self::OWN );
 
 		// Core leaves meta out of a post's REST answer unless the post type
 		// supports custom fields, whatever the meta's show_in_rest says.

@@ -11,7 +11,8 @@
     }
   ],
   "require": {
-    "php": ">=8.3"
+    "php": ">=8.3",
+    "sugarcommerce/support": "dev-main"
   },
   "autoload": {
     "psr-4": {
@@ -66,5 +67,14 @@
     "format:check": "phpcs --standard=phpcs-format.xml.dist",
     "test:unit": "phpunit",
     "test:core": "phpunit -c phpunit-core.xml.dist"
-  }
+  },
+  "repositories": [
+    {
+      "type": "path",
+      "url": "../support",
+      "options": {
+        "symlink": false
+      }
+    }
+  ]
 }
