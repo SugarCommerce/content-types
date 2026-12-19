@@ -3,7 +3,7 @@
   "description": "Register WordPress post types and taxonomies with every label written for you.",
   "type": "library",
   "license": "GPL-2.0-or-later",
-  "homepage": "https://github.com/sugarcommerce/content-types",
+  "homepage": "https://github.com/SugarCommerce/content-types",
   "authors": [
     {
       "name": "David Sherlock",
@@ -30,8 +30,8 @@
   "minimum-stability": "dev",
   "prefer-stable": true,
   "support": {
-    "issues": "https://github.com/sugarcommerce/content-types/issues",
-    "source": "https://github.com/sugarcommerce/content-types"
+    "issues": "https://github.com/SugarCommerce/content-types/issues",
+    "source": "https://github.com/SugarCommerce/content-types"
   },
   "keywords": [
     "wordpress",
