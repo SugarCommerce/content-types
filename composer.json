@@ -1,6 +1,6 @@
 {
   "name": "sugarcommerce/content-types",
-  "description": "Register WordPress post types and taxonomies from their singular names, with every label written in their own words.",
+  "description": "Register WordPress post types and taxonomies with every label written for you.",
   "type": "library",
   "license": "GPL-2.0-or-later",
   "homepage": "https://github.com/sugarcommerce/content-types",
